@@ -1,0 +1,645 @@
+/* =====================================================
+    style.css — feuille de style commune aux pages du portfolio
+    Palette : bordeaux, rose poudré et ivoire
+===================================================== */
+
+/* 1. Styles généraux */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFF9F6;
+    color: #2B2025;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    padding-top: 70px;
+}
+
+a {
+    color: #4A0E1A;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+h2 {
+    color: #A0705F;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 92%;
+    margin: auto;
+    overflow: hidden;
+}
+
+section.container {
+    padding-top: 45px;
+    padding-bottom: 25px;
+}
+
+.container p {
+    text-align: justify;
+}
+
+
+/* 2. En-tête et navigation */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 100;
+    background-color: #FFF9F6;
+    box-shadow: 0 3px 10px #CDB8A9;
+}
+
+.site-header .container {
+    height: 70px;
+    overflow: visible;
+}
+
+.logo {
+    float: left;
+    margin-top: 8px;
+    color: #4A0E1A;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+.logo-icon {
+    color: #B8897A;
+}
+
+.sous-titre {
+    color: #6D5A5F;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 10px;
+    font-style: normal;
+}
+
+.site-header nav {
+    float: left;
+    margin-top: 24px;
+    margin-left: 20px;
+}
+
+.list-nav li {
+    float: left;
+    margin-right: 11px;
+    list-style-type: none;
+}
+
+.list-nav a {
+    color: #4A0E1A;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.list-nav a:hover,
+.list-nav a.actif {
+    color: #B8897A;
+    text-decoration: underline;
+}
+
+
+/* 3. Boutons et liens sociaux */
+.btn-row {
+    margin-top: 22px;
+    overflow: hidden;
+}
+
+.btn {
+    float: left;
+    margin: 0 12px 12px 0;
+    padding: 11px 22px;
+    border: 2px solid #B8897A;
+    border-radius: 30px;
+    background-color: #4A0E1A;
+    color: #FFFFFF;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #6B1B2C;
+    box-shadow: 3px 3px 8px #B8897A;
+}
+
+.btn-secondaire {
+    background-color: #B8897A;
+}
+
+.btn-secondaire:hover {
+    background-color: #6B1B2C;
+}
+
+.socials {
+    margin-top: 22px;
+    overflow: hidden;
+}
+
+.socials a {
+    float: left;
+    margin: 0 10px 10px 0;
+    padding: 5px 15px;
+    border: 1px solid #F7E8E3;
+    border-radius: 25px;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.socials a:hover {
+    background-color: #B8897A;
+}
+
+
+/* 4. Bannière principale de la page d'accueil */
+.hero {
+    padding: 65px 0;
+    background-image: linear-gradient(to right, #2A060F, #4A0E1A, #6B1B2C);
+    color: #FFF9F6;
+    box-shadow: 0 6px 16px #B8897A;
+}
+
+.hero-content {
+    float: left;
+    width: 55%;
+}
+
+.hero-image {
+    float: right;
+    width: 40%;
+}
+
+.hero h1 {
+    color: #FFF9F6;
+    font-size: 58px;
+    font-style: italic;
+    line-height: 1.15;
+    text-shadow: 2px 2px 6px black;
+}
+
+.hero .name {
+    margin-top: 20px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.hero .role {
+    margin-top: 5px;
+    color: #F7E8E3;
+}
+
+.hero .lead {
+    max-width: 500px;
+    margin-top: 15px;
+    color: #F7E8E3;
+}
+
+.hero-image img {
+    width: 97%;
+    height: auto;
+    border: 3px solid #B8897A;
+    border-radius: 20px;
+    box-shadow: 8px 8px 20px black;
+}
+
+
+/* 5. Bannières des pages internes */
+.banniere {
+    height: 200px;
+    background-color: #2A060F;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #FFF9F6;
+}
+
+.banniere h1 {
+    padding-top: 55px;
+    color: #FFF9F6;
+    font-size: 36px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.banniere p {
+    color: #F7E8E3;
+}
+
+
+/* 6. Cartes et grilles */
+.grid {
+    padding: 10px 0;
+    overflow: hidden;
+}
+
+.card {
+    margin-bottom: 20px;
+    padding: 20px 2%;
+    overflow: hidden;
+    border: 1px solid #CDB8A9;
+    border-radius: 18px;
+    background-image: linear-gradient(to right, #FBEFEA, #F7E8E3);
+    color: #2B2025;
+    box-shadow: 4px 4px 10px #D9C3BA;
+}
+
+.card h2,
+.card h3 {
+    color: #4A0E1A;
+}
+
+.grid-3 .card {
+    float: left;
+    width: 25.5%;
+    margin-right: 1.2%;
+    margin-left: 1.2%;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 13px;
+}
+
+.card p {
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.card ul,
+.card ol {
+    margin-left: 22px;
+    font-size: 13px;
+}
+
+.card li {
+    margin-bottom: 6px;
+}
+
+.card video {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 14px;
+}
+
+.tag {
+    float: left;
+    margin: 0 6px 6px 0;
+    padding: 2px 12px;
+    border-radius: 20px;
+    background-color: #4A0E1A;
+    color: #FFFFFF;
+    font-size: 11px;
+}
+
+
+/* 7. Parcours et images flottantes */
+.etape {
+    margin-bottom: 10px;
+    padding-left: 25px;
+    border-left: 3px solid #B8897A;
+}
+
+.etape img {
+    float: right;
+    width: 200px;
+    margin: 0 0 10px 20px;
+}
+
+.periode {
+    color: #6B1B2C;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.lieu {
+    color: #6D5A5F;
+    font-style: italic;
+}
+
+.flottant-gauche {
+    float: left;
+    width: 300px;
+    margin: 0 25px 15px 0;
+}
+
+
+/* 8. Tableaux */
+table {
+    width: 100%;
+    margin-bottom: 25px;
+    border-collapse: collapse;
+    background-color: #FBEFEA;
+    color: #2B2025;
+}
+
+caption {
+    padding: 8px 0;
+    color: #A0705F;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    text-align: left;
+    caption-side: top;
+}
+
+th,
+td {
+    padding: 10px 14px;
+    border: 1px solid #CDB8A9;
+    text-align: left;
+}
+
+thead th {
+    background-color: #4A0E1A;
+    color: #FFFFFF;
+}
+
+tbody tr:hover {
+    background-color: #F7E8E3;
+}
+
+
+/* 9. Galerie et qualités */
+figure {
+    float: left;
+    width: 26.5%;
+    margin: 0 1.2% 20px;
+    padding: 12px 1.5%;
+    border: 1px solid #CDB8A9;
+    border-radius: 18px;
+    background-color: #FBEFEA;
+    color: #2B2025;
+    box-shadow: 4px 4px 10px #D9C3BA;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: #6D5A5F;
+    font-size: 13px;
+    text-align: center;
+}
+
+.qualites li {
+    margin-bottom: 8px;
+    margin-left: 22px;
+    list-style-type: square;
+}
+
+
+/* 10. Quiz */
+.quiz-carte {
+    width: 66%;
+    margin: auto;
+}
+
+.option {
+    margin: 6px 0;
+    padding: 8px 14px;
+    border: 1px solid #CDB8A9;
+    border-radius: 12px;
+    background-color: #FFF9F6;
+}
+
+.option:hover {
+    border-color: #4A0E1A;
+    background-color: #F7E8E3;
+}
+
+
+/* 11. Formulaire de contact */
+.contact-texte {
+    float: left;
+    width: 45%;
+}
+
+.contact-form {
+    float: right;
+    width: 46%;
+}
+
+.champ {
+    margin-bottom: 14px;
+}
+
+.champ label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea {
+    width: 88%;
+    padding: 10px;
+    border: 1px solid #CDB8A9;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 140px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #4A0E1A;
+    background-color: #FFF9F6;
+}
+
+
+/* 12. Citations */
+.citation {
+    margin: 20px 0;
+    padding-left: 18px;
+    border-left: 4px solid #B8897A;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+}
+
+.signature {
+    color: #A0705F;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+}
+
+
+/* 13. Pied de page */
+.site-footer {
+    margin-top: 40px;
+    padding: 30px 0;
+    background-image: linear-gradient(to right, #2A060F, #4A0E1A);
+    color: #F7E8E3;
+}
+
+.footer-gauche {
+    float: left;
+}
+
+.site-footer .socials {
+    float: right;
+    margin-top: 0;
+}
+
+.site-footer a {
+    color: #FFFFFF;
+}
+
+.site-footer .brand {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+}
+
+.site-footer p {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+
+/* 14. Adaptation aux écrans plus petits
+   Le menu reste visible sans JavaScript. */
+@media only screen and (max-width: 1000px) {
+    body {
+        padding-top: 0;
+    }
+
+    .site-header {
+        position: static;
+        height: auto;
+    }
+
+    .site-header .container {
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .logo {
+        float: none;
+        display: block;
+        margin-top: 0;
+    }
+
+    .site-header nav {
+        float: none;
+        margin: 12px 0 0;
+    }
+
+    .list-nav li {
+        margin-right: 12px;
+        margin-bottom: 7px;
+    }
+
+    .list-nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .quiz-carte {
+        width: 86%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content,
+    .hero-image {
+        float: none;
+        width: 100%;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .grid-3 .card,
+    figure {
+        float: none;
+        width: auto;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .grid-3 .card {
+        padding: 20px 4%;
+    }
+
+    figure {
+        padding: 12px 4%;
+    }
+
+    .etape img,
+    .flottant-gauche {
+        float: none;
+        width: 100%;
+        margin: 0 0 15px;
+    }
+
+    .contact-texte,
+    .contact-form {
+        float: none;
+        width: auto;
+        margin-bottom: 20px;
+    }
+
+    .contact-form {
+        padding: 20px 4%;
+    }
+
+    .quiz-carte {
+        width: auto;
+        padding: 20px 4%;
+    }
+
+    .banniere h1 {
+        padding-top: 65px;
+        font-size: 26px;
+    }
+
+    .footer-gauche,
+    .site-footer .socials {
+        float: none;
+    }
+
+    .site-footer .socials {
+        margin-top: 15px;
+    }
+}

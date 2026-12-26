@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ines Triki</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <div class="container">
+            <a href="index.html" class="logo">Ines Triki <span class="logo-icon">♡</span>
+                <br><span class="sous-titre">Portfolio — Génie Informatique</span></a>
+
+            <nav id="menu">
+                <ul class="list-nav">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="stages.html">Stages</a></li>
+                    <li><a href="evenements.html">Événements</a></li>
+                    <li><a href="etudes.html">Études</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="contact.html" class="actif">Contact</a></li>
+                    <li><a href="iit.html">IIT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banniere banniere-contact">
+            <div class="container">
+                <h1>Me contacter ♡</h1>
+                <p>N'hésitez pas à m'envoyer un message !</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="contact-texte">
+                <h2>Parlons de votre prochaine idée.</h2>
+                <p>Vous avez une question, une proposition de collaboration ou simplement envie d'échanger ? N'hésitez pas à me contacter.</p>
+                <br>
+                <p><strong>E-mail :</strong> <a href="mailto:trikiines2017@gmail.com">trikiines2017@gmail.com</a></p>
+                <p><strong>Ville :</strong> Sfax, Tunisie</p>
+            </div>
+
+            <form class="card contact-form" name="formContact">
+                <div class="champ">
+                    <label for="nom">Nom *</label><br>
+                    <input type="text" id="nom" name="nom">
+                </div>
+                <div class="champ">
+                    <label for="email">Email *</label><br>
+                    <input type="text" id="email" name="email">
+                </div>
+                <div class="champ">
+                    <label for="sujet">Sujet</label><br>
+                    <input type="text" id="sujet" name="sujet">
+                </div>
+                <div class="champ">
+                    <label for="message">Message *</label><br>
+                    <textarea id="message" name="message"></textarea>
+                </div>
+                <input type="button" class="btn" value="Envoyer" onclick="envoyer()">
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-gauche">
+                <a href="index.html" class="brand">Ines Triki ♡</a>
+                <p>© 2026 Ines Triki — Portfolio personnel</p>
+            </div>
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/ines-triki-glsi/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/InesTr5" target="_blank">GitHub</a>
+                <a href="https://www.instagram.com/__ines_triki__/" target="_blank">Instagram</a>
+                <a href="contact.html">Retour en haut ↑</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/contact.js"></script>
+</body>
+</html>

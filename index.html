@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | Ines Triki</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <!-- HEADER : identique sur les 10 pages. position:fixed dans le CSS = il reste en haut. -->
+    <header class="site-header" id="top">
+        <div class="container">
+            <a href="index.html" class="logo">Ines Triki <span class="logo-icon">♡</span>
+                <br><span class="sous-titre">Portfolio — Génie Informatique</span></a>
+
+            <nav id="menu">
+                <ul class="list-nav">
+                    <li><a href="index.html" class="actif">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="stages.html">Stages</a></li>
+                    <li><a href="evenements.html">Événements</a></li>
+                    <li><a href="etudes.html">Études</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="iit.html">IIT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN : le contenu principal, propre à chaque page -->
+    <main>
+
+        <!-- SECTION 1 : HERO (dégradé bordeaux). Le texte flotte à gauche, l'image à droite (float dans le CSS) -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Dream Big,<br>Code Bigger ✨</h1>
+                    <!-- h1 : UN seul titre principal par page ; <br> = saut de ligne -->
+                    <p class="name">Ines Triki</p>
+                    <p class="role">Étudiante en Cycle d'ingénierie Génie Informatique ♡</p>
+                    <p class="lead">Passionnée par la technologie, l'innovation et l'apprentissage, je construis mon
+                        avenir avec curiosité et détermination.</p>
+
+                    <div class="btn-row">
+                        <a href="parcours.html" class="btn">Découvrir mon parcours</a> <!-- lien vers une autre page -->
+                        <a href="#projets" class="btn btn-secondaire">Voir mes projets</a>
+                        <!-- lien vers une ANCRE : id="projets" plus bas -->
+                    </div>
+
+                    <div class="socials">
+                        <a href="https://github.com/" target="_blank">GitHub</a>
+                        <!-- target="_blank" : nouvel onglet -->
+                        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+                        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/profile.png" alt="Illustration : ordinateur portable affichant du code">
+                    <!-- alt : texte alternatif -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : A PROPOS -->
+        <section class="container">
+            <h2>À propos de moi ♡</h2>
+            <p>Je suis Ines Triki, étudiante en Cycle d'ingénierie Génie Informatique à l'Institut International de Technologie (IIT) à
+                Sfax. Après une Licence en Génie Logiciel et Systèmes d'Information à la Faculté des Sciences de Sfax , j'ai poursuivi mon parcours dans le
+                domaine de l'informatique. Je m'intéresse au développement, aux nouvelles technologies et à la création
+                de solutions informatiques. Ce portfolio présente mon parcours, mes compétences, mes expériences et mes
+                projets.</p>
+        </section>
+
+        <!-- SECTION 3 : DOMAINES D'INTERET : 3 cartes (article) dans une grille -->
+        <section class="container">
+            <h2>Mes domaines d'intérêt ♡</h2>
+            <div class="grid grid-3">
+                <article class="card"> <!-- article = contenu indépendant -->
+                    <h3>Développement informatique</h3>
+                    <p>Découvrir les langages de programmation et apprendre à créer des applications.</p>
+                </article>
+                <article class="card">
+                    <h3>Innovation</h3>
+                    <p>Imaginer de nouvelles idées et chercher des solutions aux problèmes.</p>
+                </article>
+                <article class="card">
+                    <h3>Nouvelles technologies</h3>
+                    <p>Découvrir les évolutions technologiques et développer mes connaissances.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION 4 : PROJETS (id="projets" = l'ancre du bouton "Voir mes projets") -->
+        <section class="container" id="projets">
+            <h2>Mes projets ♡</h2>
+            <div class="grid grid-3">
+                <article class="card">
+                    <img src="images/projet-portfolio.png" alt="Projet de site web personnel">
+                    <h3>Site web personnel</h3>
+                    <p>Création de mon portfolio personnel avec HTML, CSS et JavaScript.</p>
+                    <a href="etudes.html" class="btn">Voir le projet</a>
+                </article>
+                <article class="card">
+                    <img src="images/projet-academique.png" alt="Travaux académiques">
+                    <h3>Projets académiques GameHub</h3>
+                    <p>Ce projet client-serveur développe en Java. Son objectif académiques est de maitriser les communication réseau distribuées, les sockets et les échanges en temps réel.</p>
+                    <a href="etudes.html" class="btn">Voir les projets</a>
+                </article>
+                <article class="card">
+                    <img src="images/projet-pfe.png" alt="Projet de Fin d'Études">
+                    <h3>Projet de Fin d'Études</h3>
+                    <p>GestionPro, une application web innovante dédiée la gestion intelligente des projets. Notre solution vise centraliser, structurer et
+                        automatiser l'ensemble des processus liés la gestion de projet.</p>
+                    <a href="etudes.html" class="btn">Découvrir</a>
+                </article>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- FOOTER : identique sur les 10 pages -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-gauche">
+                <a href="index.html" class="brand">Ines Triki ♡</a>
+                <p>© 2026 Ines Triki — Portfolio personnel</p>
+            </div>
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/ines-triki-glsi/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/InesTr5" target="_blank">GitHub</a>
+                <a href="https://www.instagram.com/__ines_triki__/" target="_blank">Instagram</a>
+                <a href="index.html">Retour en haut ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
